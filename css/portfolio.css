@@ -1,0 +1,77 @@
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 30px;
+    background-color: #73f7b9;
+    color: white;
+    margin:0 auto;
+}
+
+/* 다크모드
+body.dark {
+            background: #1e1e1e;
+            color:#fff;
+        }
+        body {
+            transition:0.6s;
+        }
+
+*/
+
+slider1 > img {
+    display: flex;
+    width:30%;
+
+}
+
+footer {
+    margin: 0;
+    background-color:#73f7b9;
+}
+
+
+/* 모바일 화면 (768px 이하) */
+@media (max-width: 768px) {
+    .hamburger {
+        
+        display: flex;
+        /* 모바일에서 햄버거 버튼 보이기 */
+    }
+    .slider {height:400px}
+    .menu {
+        display: none;
+        /* 평소에는 메뉴 숨김 */
+        flex-direction: column;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        background-color: white;
+        color:gray;
+        padding: 20px;
+        box-sizing: border-box;
+        gap: 15px;
+        margin-left: 0;
+        /* PC용 왼쪽 마진 초기화 */
+    }
+    .menu a.login {
+        background-color: transparent;
+        color: #4395ec;
+        padding: 0;
+        border-radius: 0;
+    }
+    .menu li {
+        width: 100%;
+        border-bottom: 1px solid rgba(175, 175, 175, 0.15); /* 연한 회색 밑줄 */
+    }
+    /* 모바일에서는 오른쪽으로 밀어내던 속성을 해제하여 순서대로 정렬되게 함 */
+    .menu .auth-menu {
+        margin-left: 0;
+    }
+
+    /* 자바스크립트로 active 클래스가 붙었을 때 세로로 펼침 */
+    .menu.active {
+        display: flex;
+    }
+}

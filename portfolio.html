@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./css/portfolio.css">
+    <script src="./js/portfolio.js" defer></script>
+</head>
+<body>
+    <header class="header">
+        <nav>
+            <a href="#">About</a>
+            <a href="#">Skills</a>
+            <a href="#">Projects</a>
+            <a href="#">Contact</a>
+        </nav>
+    </header>
+    <main>
+        <section id="hero">
+            <h1>신형찬</h1>
+            <p>데이터 엔지니어 및 AI 엔지니어를 꿈꾸는 학생입니다.</p>
+        </section>
+        <section id="about">
+            <h2>신형찬</h2>
+            <img src="./img/profile.jpg" alt="증명사진">
+            <p>전공 : 컴퓨터공학부 소프트웨어전공</p>
+            <p>관심 분야 : 데이터 엔지니어링</p>
+        </section>
+
+        <section id="skills">
+            <h2>Skills</h2>
+            <p>1. Python</p>
+            <p>2. Java</p>
+            <p>3. HTML/CSS/JavaScript</p>
+            <p></p>
+        </section>
+        <section id="projects">
+
+        </section>
+
+        <section id="contact">
+            <h2>Contact</h2>
+            <p></p>
+        </section>
+    </main>
+
+    <footer>
+        <p>
+    </footer>
+
+    <!-- 자바스크립트 -->
+    <script>
+        const hamburgerBtn = document.getElementById('hamburger-btn');
+        const menu = document.getElementById('menu');
+
+        hamburgerBtn.addEventListener('click', () => {
+            menu.classList.toggle('active');
+        });
+    </script>
+</body>
+</html>
