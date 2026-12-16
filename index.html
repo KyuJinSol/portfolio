@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>신형찬 포트폴리오</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css">
+    <link rel="stylesheet" href="./css/portfolio.css">
+    <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js" defer></script>
+    <script src="./js/portfolio.js" defer></script>
+</head>
+
+<body>
+
+    <header class="header">
+        <a href="#hero" class="section-link">신형찬 포트폴리오</a>
+
+        <button type="button" class="hamburger" id="hamburger-btn">
+            ☰ 메뉴 열기
+        </button>
+
+        <nav class="tabs menu" id="menu">
+            <a href="#about" class="tab-btn">About</a>
+            <a href="#skills" class="tab-btn">Skills</a>
+            <a href="#projects" class="tab-btn">Projects</a>
+            <a href="#contact" class="section-link">Contact</a>
+            <button type="button" class="mode-btn" id="mode">🌙 다크 모드</button>
+        </nav>
+    </header>
+
+    <main>
+
+        <section class="panel active" id="hero">
+            <div class="hero-map" data-aos="fade-up">
+                <div class="hero-center">
+                    <h1><span>안녕하세요,</span> <span>신형찬입니다.</span></h1>
+                    <p><span>데이터 엔지니어를 꿈꾸는</span> <span>소프트웨어 전공 학생입니다.</span></p>
+                </div>
+
+                <div class="hero-orbit">
+                    <span class="hero-line hero-line-up"></span>
+                    <span class="hero-line hero-line-down"></span>
+                    <a href="#about" class="section-link hero-node hero-about"><span>About</span></a>
+                    <a href="#skills" class="section-link hero-node hero-skills"><span>Skills</span></a>
+                    <a href="#projects" class="section-link hero-node hero-projects"><span>Projects</span></a>
+                    <a href="#contact" class="section-link hero-node hero-contact"><span>Contact</span></a>
+                </div>
+            </div>
+        </section>
+
+        <section class="panel" id="about">
+            <h2>About</h2>
+
+            <div class="about-pic">
+                <img src="./img/profile.jpg" alt="프로필 사진">
+
+                <div class="about-text">
+                    <h3>신형찬</h3>
+                    <p>데이터 엔지니어 지망생</p>
+                    <p>2021.02 :  서울대성고 졸업</p>
+                    <p>2023.03 ~ : 삼육대 입학 및 재학 중</P>
+                </div>
+            </div>
+
+            <p>소프트웨어를 전공하며 프로그래밍을 공부하고 있습니다.</p>
+            <p>게임 기록과 통계를 활용한 데이터 분석에 관심이 있습니다.</p>
+            <p>CNN에서 Fine-Tuning을 통한 객체 탐지/분할 및 RL에 관심이 있습니다.</p>
+        </section>
+        <section class="panel" id="skills">
+            <h2>Skills</h2>
+
+            <ul>
+                <li>HTML · CSS: 웹페이지 구현과 디자인</li>
+                <li>JavaScript: 탭과 버튼 이벤트 구현</li>
+                <li>Python · Java · C: 수업에서 배운 프로그래밍</li>
+                <li>MySQL · MariaDB : SQL 기초</li>
+                <li>PyCharm : PyCharm을 통한 SVM · CNN 모델 구현</li>
+            </ul>
+        </section>
+
+        <section class="panel" id="projects">
+            <h2>Projects</h2>
+
+            <article class="project">
+                <h3>1. 토스 비즈니스 웹페이지 일부 제작</h3>
+                <img src="./img/project1.png" alt="직접 제작한 웹페이지 화면">
+                <p>수업시간에 배운 HTML과 CSS를 활용해 제작한 웹페이지입니다.</p>
+            </article>
+
+            <article class="project">
+                <h3>2. 간소화한 길 찾기 웹사이트</h3>
+
+                <video controls autoplay muted playsinline loop>
+                    <source src="./video/project2.mp4" type="video/mp4">
+                </video>
+
+                <a href="https://github.com/KyuJinSol/Map_pro">GitHub에서 코드 보기(미완)</a>
+                <p>HTML,CSS,js,python, SQL을 활용한 프론트,백엔드 서버 형성 실습입니다.</p>
+            </article>
+
+            <article class="project">
+                <h3>3. 객체 탐지 실습</h3>
+                <img src="./img/project3.png" alt="Yolo11 객체 탐지 실행 화면">
+                <p>Yolo11 영상 객체 탐지 실습 결과 화면입니다.</p>
+            </article>
+        </section>
+
+        <section class="panel" id="contact">
+            <h2>Contact</h2>
+            <p>
+                개인 이메일:
+                <span class="contact-email">spaceskystar030531@gmail.com</span>
+                <br>
+                학교 이메일 :
+                <span class="contact-email">shc03@syuin.ac.kr</span>
+            </p>
+        </section>
+    </main>
+
+    <footer>
+        <p>Write by 2023100890 신형찬(2026)</p>
+    </footer>
+</body>
+
+</html>
