@@ -17,7 +17,7 @@
 - https://hianna.tistory.com/736 - 얇은 대각선 참고
 
 4. 배포 주소
--
+- https://kyujinsol.github.io/portfolio/
 
 [AI 사용 서약]
 본 과제의 코드, 디자인, 글은 생성형 AI(ChatGPT, Claude,
