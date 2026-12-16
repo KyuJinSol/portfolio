@@ -11,7 +11,9 @@
 
 3. 참고 사이트
 - MDN Web Docs — 화면 전환, CSS 효과, HTML 영상 재생에 사용한 문법 참고
-- https://ninnydesign.tistory.com/59 - AOS 사용법 참고
+- https://ninnydesign.tistory.com/59
+- https://developer-talk.tistory.com/535
+- https://anerim.tistory.com/16 - AOS 사용법 참고
 - https://hianna.tistory.com/736 - 얇은 대각선 참고
 
 4. 배포 주소
