@@ -16,6 +16,7 @@
 - https://anerim.tistory.com/16 - AOS 사용법 참고
 - https://hianna.tistory.com/736 - 얇은 대각선 참고
 - https://inpa.tistory.com/entry/CSS-%F0%9F%93%9A-pointer-events-%ED%81%B4%EB%A6%AD-%EC%9D%B4%EB%B2%A4%ED%8A%B8-%EB%B0%A9%EC%A7%80 - 클릭 이벤트 방지(pointer-events : none 참고)
+- 학교 로고 사진 : https://www.syu.ac.kr/pg_thum/
 
 4. 배포 주소
 - https://kyujinsol.github.io/portfolio/
