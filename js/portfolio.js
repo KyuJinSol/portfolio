@@ -34,7 +34,6 @@ links.forEach(function (link) {
             return;
         }
 
-        
         if (currentPanel.classList.contains("panel-leaving")) {
             return;
         }
@@ -42,7 +41,6 @@ links.forEach(function (link) {
         currentPanel.classList.remove("panel-entering");
         currentPanel.classList.add("panel-leaving");
 
-        
         setTimeout(function () {
             showPanel(targetPanel, targetSelector);
         }, 400);
